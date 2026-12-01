@@ -23,7 +23,7 @@
     "dev:totp": "tsx scripts/dev-totp.ts"
   },
   "devDependencies": {
-    "@nestjs/testing": "12.4.2",
+    "@nestjs/testing": "12.6.3",
     "@types/node": "^26.6.6",
     "@types/pg": "^8.23.1",
     "prisma": "7.10.1",
